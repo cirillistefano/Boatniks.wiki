@@ -1,4 +1,5 @@
 Welcome to the Boatniks wiki!
 
 
-![screenshot](https://github.com/cirillistefano/Boatniks/assets/56515908/d31f1ec0-5930-41a3-a227-2486fbfba2bc)
+
+![screenshot](https://github.com/cirillistefano/Boatniks/assets/56515908/ec86ef70-e4f3-4623-af5c-58017ebce291)
