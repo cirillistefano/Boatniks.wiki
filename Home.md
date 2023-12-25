@@ -8,4 +8,4 @@ Welcome to the Boatniks wiki!
 
 A visual example:
 
-(https://github.com/cirillistefano/Boatniks/blob/main/boatnik.png)
+![boatnik](https://github.com/cirillistefano/Boatniks/assets/56515908/a7fed9c2-5a80-44cf-a875-4658e8863fb2)
